@@ -1,0 +1,169 @@
+[
+  {
+    "room_id": "NTMYO_A101",
+    "name": "A Blok 101 Derslik",
+    "capacity": 40,
+    "type": "lecture",
+    "building": "A Blok",
+    "equipment": [
+      "Projeksiyon",
+      "Beyaz Tahta"
+    ]
+  },
+  {
+    "room_id": "NTMYO_A102",
+    "name": "A Blok 102 Derslik",
+    "capacity": 35,
+    "type": "lecture",
+    "building": "A Blok",
+    "equipment": [
+      "Projeksiyon",
+      "Beyaz Tahta"
+    ]
+  },
+  {
+    "room_id": "NTMYO_A103",
+    "name": "A Blok 103 Derslik",
+    "capacity": 30,
+    "type": "lecture",
+    "building": "A Blok",
+    "equipment": [
+      "Projeksiyon",
+      "Beyaz Tahta"
+    ]
+  },
+  {
+    "room_id": "NTMYO_B101",
+    "name": "B Blok 101 Derslik",
+    "capacity": 45,
+    "type": "lecture",
+    "building": "B Blok",
+    "equipment": [
+      "Projeksiyon",
+      "Beyaz Tahta"
+    ]
+  },
+  {
+    "room_id": "NTMYO_B102",
+    "name": "B Blok 102 Derslik",
+    "capacity": 40,
+    "type": "lecture",
+    "building": "B Blok",
+    "equipment": [
+      "Projeksiyon",
+      "Beyaz Tahta"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB1",
+    "name": "Bilgisayar Laboratuvarı 1",
+    "capacity": 24,
+    "type": "lab",
+    "building": "B Blok",
+    "equipment": [
+      "Bilgisayar",
+      "Projeksiyon",
+      "Network"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB2",
+    "name": "Bilgisayar Laboratuvarı 2",
+    "capacity": 24,
+    "type": "lab",
+    "building": "B Blok",
+    "equipment": [
+      "Bilgisayar",
+      "Projeksiyon",
+      "Network"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB3",
+    "name": "Fizik Laboratuvarı",
+    "capacity": 20,
+    "type": "lab",
+    "building": "C Blok",
+    "equipment": [
+      "Fizik Ekipmanları",
+      "Projeksiyon"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB4",
+    "name": "Kimya Laboratuvarı",
+    "capacity": 20,
+    "type": "lab",
+    "building": "C Blok",
+    "equipment": [
+      "Kimya Ekipmanları",
+      "Havalandırma"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB5",
+    "name": "Elektronik Laboratuvarı",
+    "capacity": 20,
+    "type": "lab",
+    "building": "C Blok",
+    "equipment": [
+      "Elektronik Ekipmanları",
+      "Osiloskop"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB6",
+    "name": "Makine Laboratuvarı",
+    "capacity": 25,
+    "type": "lab",
+    "building": "D Blok",
+    "equipment": [
+      "Makine Ekipmanları",
+      "CNC"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB7",
+    "name": "Tekstil Laboratuvarı",
+    "capacity": 20,
+    "type": "lab",
+    "building": "D Blok",
+    "equipment": [
+      "Tekstil Ekipmanları",
+      "Dokuma Tezgahı"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB8",
+    "name": "Gıda Laboratuvarı",
+    "capacity": 20,
+    "type": "lab",
+    "building": "D Blok",
+    "equipment": [
+      "Gıda Ekipmanları",
+      "Analiz Cihazları"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB9",
+    "name": "El Sanatları Atölyesi",
+    "capacity": 15,
+    "type": "lab",
+    "building": "E Blok",
+    "equipment": [
+      "El Sanatları Ekipmanları",
+      "Çalışma Masaları"
+    ]
+  },
+  {
+    "room_id": "NTMYO_LAB10",
+    "name": "Kuyumculuk Atölyesi",
+    "capacity": 15,
+    "type": "lab",
+    "building": "E Blok",
+    "equipment": [
+      "Kuyumculuk Ekipmanları",
+      "Güvenlik Sistemleri"
+    ]
+  }
+]

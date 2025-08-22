@@ -1,0 +1,197 @@
+[
+  {
+    "id": "ntmyo_el_sanatlari",
+    "name": "El Sanatları",
+    "classes": [
+      "1. Sınıf",
+      "2. Sınıf"
+    ],
+    "sub_departments": [
+      {
+        "id": "ntmyo_halicilik",
+        "name": "Halıcılık ve Kilimcilik",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_mimari_dekoratif",
+        "name": "Mimari Dekoratif Sanatlar",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_kuyumculuk",
+        "name": "Kuyumculuk ve Takı Tasarımı",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      }
+    ]
+  },
+  {
+    "id": "ntmyo_makine_metal",
+    "name": "Makine ve Metal Teknolojileri",
+    "classes": [
+      "1. Sınıf",
+      "2. Sınıf"
+    ],
+    "sub_departments": [
+      {
+        "id": "ntmyo_tekstil_halı_makineleri",
+        "name": "Tekstil ve Halı Makineleri",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_makine",
+        "name": "Makine",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_imalat_yurutme",
+        "name": "İmalat Yürütme Sistemi Operatörlüğü",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      }
+    ]
+  },
+  {
+    "id": "ntmyo_gida",
+    "name": "Gıda İşleme Bölümü",
+    "classes": [
+      "1. Sınıf",
+      "2. Sınıf"
+    ],
+    "sub_departments": [
+      {
+        "id": "ntmyo_un_unlu_mamuller",
+        "name": "Un ve Unlu Mamüller Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_gida_teknolojisi",
+        "name": "Gıda Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_gida_kalite_kontrol",
+        "name": "Gıda Kalite Kontrolü ve Analizi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      }
+    ]
+  },
+  {
+    "id": "ntmyo_tekstil",
+    "name": "Tekstil, Giyim, Ayakkabı ve Deri",
+    "classes": [
+      "1. Sınıf",
+      "2. Sınıf"
+    ],
+    "sub_departments": [
+      {
+        "id": "ntmyo_ayakkabi_tasarim",
+        "name": "Ayakkabı Tasarım ve Üretim",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_giyim_uretim",
+        "name": "Giyim Üretim Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_tekstil_teknolojisi",
+        "name": "Tekstil Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      }
+    ]
+  },
+  {
+    "id": "ntmyo_kimya",
+    "name": "Kimya ve Kimyasal İşleme Teknolojisi",
+    "classes": [
+      "1. Sınıf",
+      "2. Sınıf"
+    ],
+    "sub_departments": [
+      {
+        "id": "ntmyo_kimya_teknolojisi",
+        "name": "Kimya Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      }
+    ]
+  },
+  {
+    "id": "ntmyo_elektronik",
+    "name": "Elektronik ve Otomasyon",
+    "classes": [
+      "1. Sınıf",
+      "2. Sınıf"
+    ],
+    "sub_departments": [
+      {
+        "id": "ntmyo_kontrol_otomasyon",
+        "name": "Kontrol ve Otomasyon",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_mekatronik",
+        "name": "Mekatronik",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_radyo_tv",
+        "name": "Radyo ve Televizyon Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_elektronik_haberlesme",
+        "name": "Elektronik Haberleşme",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_elektronik_teknolojisi",
+        "name": "Elektronik Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_biyomedikal",
+        "name": "Biyomedikal Cihaz Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      }
+    ]
+  },
+  {
+    "id": "ntmyo_elektrik",
+    "name": "Elektrik ve Enerji",
+    "classes": [
+      "1. Sınıf",
+      "2. Sınıf"
+    ],
+    "sub_departments": [
+      {
+        "id": "ntmyo_dogalgaz_tesisat",
+        "name": "Doğalgaz ve Tesisat Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_elektrik",
+        "name": "Elektrik",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      },
+      {
+        "id": "ntmyo_iklimlendirme_soğutma",
+        "name": "İklimlendirme ve Soğutma Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      }
+    ]
+  },
+  {
+    "id": "ntmyo_motorlu_araclar",
+    "name": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+    "classes": [
+      "1. Sınıf",
+      "2. Sınıf"
+    ],
+    "sub_departments": [
+      {
+        "id": "ntmyo_otomotiv",
+        "name": "Otomotiv Teknolojisi",
+        "classes": ["1. Sınıf", "2. Sınıf"]
+      }
+    ]
+  }
+]
