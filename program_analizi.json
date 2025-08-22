@@ -1,0 +1,1214 @@
+[
+  {
+    "department": "Ayakkabı Tasarım ve Üretim",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Ayakkabı Tasarımı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Ayakkabı Tasarım ve Üretim 1. Sınıf"
+      },
+      {
+        "name": "Ayakkabı Üretim Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Ayakkabı Tasarım ve Üretim 1. Sınıf"
+      },
+      {
+        "name": "Deri İşleme Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Ayakkabı Tasarım ve Üretim 2. Sınıf"
+      },
+      {
+        "name": "Ayakkabı Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Ayakkabı Tasarım ve Üretim 2. Sınıf"
+      },
+      {
+        "name": "Ayakkabı Kalite Kontrolü",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Ayakkabı Tasarım ve Üretim 2. Sınıf"
+      },
+      {
+        "name": "Ayakkabı Tasarımı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Ayakkabı Tasarım ve Üretim 1. Sınıf"
+      },
+      {
+        "name": "Ayakkabı Üretim Teknolojisi",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Ayakkabı Tasarım ve Üretim 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Biyomedikal Cihaz Teknolojisi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Biyomedikal Cihaz Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Biyomedikal Cihaz Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Tıbbi Görüntüleme Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Biyomedikal Cihaz Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Biyomedikal Sinyal İşleme",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Biyomedikal Cihaz Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Biyomedikal Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Biyomedikal Cihaz Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Tıbbi Cihaz Güvenliği",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Biyomedikal Cihaz Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Biyomedikal Cihazlar",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Biyomedikal Cihaz Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Tıbbi Görüntüleme Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Biyomedikal Cihaz Teknolojisi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Doğalgaz ve Tesisat Teknolojisi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Doğalgaz Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Doğalgaz ve Tesisat Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Isıtma Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Doğalgaz ve Tesisat Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Tesisat Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Doğalgaz ve Tesisat Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Doğalgaz Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Doğalgaz ve Tesisat Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Güvenlik Sistemleri",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Doğalgaz ve Tesisat Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Doğalgaz Tesisatı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Doğalgaz ve Tesisat Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Isıtma Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Doğalgaz ve Tesisat Teknolojisi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "El Sanatları",
+    "count": 10,
+    "courses": [
+      {
+        "name": "Temel Matematik",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "El Sanatları 1. Sınıf"
+      },
+      {
+        "name": "Temel Fizik",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "El Sanatları 1. Sınıf"
+      },
+      {
+        "name": "El Sanatları Tarihi",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "El Sanatları 1. Sınıf"
+      },
+      {
+        "name": "Bilgisayar Destekli Tasarım",
+        "hours": 2,
+        "type": "seçmeli",
+        "target_class": "El Sanatları 2. Sınıf"
+      },
+      {
+        "name": "El Sanatları Teknikleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "El Sanatları 1. Sınıf"
+      },
+      {
+        "name": "Desen Tasarımı",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "El Sanatları 1. Sınıf"
+      },
+      {
+        "name": "Malzeme Bilgisi",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "El Sanatları 1. Sınıf"
+      },
+      {
+        "name": "El Sanatları Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "El Sanatları 2. Sınıf"
+      },
+      {
+        "name": "Geleneksel El Sanatları",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "El Sanatları 2. Sınıf"
+      },
+      {
+        "name": "Sanat Tarihi",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "El Sanatları 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Elektrik ve Enerji",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Elektrik Makineleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektrik ve Enerji 1. Sınıf"
+      },
+      {
+        "name": "Elektrik Tesisatı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektrik ve Enerji 1. Sınıf"
+      },
+      {
+        "name": "Enerji Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektrik ve Enerji 2. Sınıf"
+      },
+      {
+        "name": "Elektrik Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Elektrik ve Enerji 2. Sınıf"
+      },
+      {
+        "name": "Elektrik Güvenliği",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Elektrik ve Enerji 2. Sınıf"
+      },
+      {
+        "name": "Elektrik Tesisatı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektrik ve Enerji 1. Sınıf"
+      },
+      {
+        "name": "Elektrik Makineleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektrik ve Enerji 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Elektronik Haberleşme",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Elektronik Haberleşme",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik Haberleşme 1. Sınıf"
+      },
+      {
+        "name": "Anten ve Propagasyon",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik Haberleşme 1. Sınıf"
+      },
+      {
+        "name": "Haberleşme Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik Haberleşme 2. Sınıf"
+      },
+      {
+        "name": "Elektronik Haberleşme Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Elektronik Haberleşme 2. Sınıf"
+      },
+      {
+        "name": "Mikrodalga Teknolojisi",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Elektronik Haberleşme 2. Sınıf"
+      },
+      {
+        "name": "Elektronik Haberleşme",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik Haberleşme 1. Sınıf"
+      },
+      {
+        "name": "Anten ve Propagasyon",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik Haberleşme 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Elektronik ve Otomasyon",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Elektronik Devreler",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik ve Otomasyon 1. Sınıf"
+      },
+      {
+        "name": "Sayısal Elektronik",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik ve Otomasyon 1. Sınıf"
+      },
+      {
+        "name": "Mikroişlemciler",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik ve Otomasyon 2. Sınıf"
+      },
+      {
+        "name": "Otomasyon Sistemleri",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Elektronik ve Otomasyon 2. Sınıf"
+      },
+      {
+        "name": "Elektronik Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Elektronik ve Otomasyon 2. Sınıf"
+      },
+      {
+        "name": "Elektronik Devreler",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik ve Otomasyon 1. Sınıf"
+      },
+      {
+        "name": "Sayısal Elektronik",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Elektronik ve Otomasyon 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Giyim Üretim Teknolojisi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Giyim Üretim Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Giyim Üretim Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Kalıp Hazırlama",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Giyim Üretim Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Giyim Tasarımı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Giyim Üretim Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Giyim Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Giyim Üretim Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Giyim Kalite Kontrolü",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Giyim Üretim Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Giyim Üretim Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Giyim Üretim Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Kalıp Hazırlama",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Giyim Üretim Teknolojisi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Gıda Kalite Kontrolü ve Analizi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Gıda Kalite Kontrolü",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Gıda Kalite Kontrolü ve Analizi 1. Sınıf"
+      },
+      {
+        "name": "Gıda Analiz Teknikleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Gıda Kalite Kontrolü ve Analizi 1. Sınıf"
+      },
+      {
+        "name": "Gıda Mikrobiyolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Gıda Kalite Kontrolü ve Analizi 2. Sınıf"
+      },
+      {
+        "name": "Gıda Kalite Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Gıda Kalite Kontrolü ve Analizi 2. Sınıf"
+      },
+      {
+        "name": "Gıda Güvenliği",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Gıda Kalite Kontrolü ve Analizi 2. Sınıf"
+      },
+      {
+        "name": "Gıda Analiz Yöntemleri",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Gıda Kalite Kontrolü ve Analizi 1. Sınıf"
+      },
+      {
+        "name": "Gıda Güvenliği",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Gıda Kalite Kontrolü ve Analizi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Gıda İşleme Bölümü",
+    "count": 8,
+    "courses": [
+      {
+        "name": "Gıda Kimyası",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Gıda İşleme Bölümü 1. Sınıf"
+      },
+      {
+        "name": "Gıda Mikrobiyolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Gıda İşleme Bölümü 1. Sınıf"
+      },
+      {
+        "name": "Gıda Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Gıda İşleme Bölümü 2. Sınıf"
+      },
+      {
+        "name": "Gıda Güvenliği",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Gıda İşleme Bölümü 2. Sınıf"
+      },
+      {
+        "name": "Gıda Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Gıda İşleme Bölümü 2. Sınıf"
+      },
+      {
+        "name": "Gıda Analiz Yöntemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Gıda İşleme Bölümü 1. Sınıf"
+      },
+      {
+        "name": "Gıda Kimyası",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Gıda İşleme Bölümü 1. Sınıf"
+      },
+      {
+        "name": "Gıda Mikrobiyolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Gıda İşleme Bölümü 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Halıcılık ve Kilimcilik",
+    "count": 8,
+    "courses": [
+      {
+        "name": "Halı Dokuma Teknikleri",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Halıcılık ve Kilimcilik 1. Sınıf"
+      },
+      {
+        "name": "Kilim Desen Tasarımı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Halıcılık ve Kilimcilik 1. Sınıf"
+      },
+      {
+        "name": "Halı ve Kilim Restorasyonu",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Halıcılık ve Kilimcilik 2. Sınıf"
+      },
+      {
+        "name": "Halı Dokuma Makineleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Halıcılık ve Kilimcilik 1. Sınıf"
+      },
+      {
+        "name": "Kilim Dokuma Teknikleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Halıcılık ve Kilimcilik 1. Sınıf"
+      },
+      {
+        "name": "Halı ve Kilim Kimyası",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Halıcılık ve Kilimcilik 1. Sınıf"
+      },
+      {
+        "name": "Halı ve Kilim Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Halıcılık ve Kilimcilik 2. Sınıf"
+      },
+      {
+        "name": "Geleneksel Motifler",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Halıcılık ve Kilimcilik 2. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Kimya Laboratuvarı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Organik Kimya",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "İnorganik Kimya",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Analitik Kimya",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Kimya Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Kimya Laboratuvarı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Organik Kimya",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Kontrol ve Otomasyon",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Kontrol Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kontrol ve Otomasyon 1. Sınıf"
+      },
+      {
+        "name": "PLC Programlama",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kontrol ve Otomasyon 1. Sınıf"
+      },
+      {
+        "name": "Otomasyon Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kontrol ve Otomasyon 2. Sınıf"
+      },
+      {
+        "name": "Kontrol Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Kontrol ve Otomasyon 2. Sınıf"
+      },
+      {
+        "name": "Endüstriyel Kontrol",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Kontrol ve Otomasyon 2. Sınıf"
+      },
+      {
+        "name": "Kontrol Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kontrol ve Otomasyon 1. Sınıf"
+      },
+      {
+        "name": "PLC Programlama",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Kontrol ve Otomasyon 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Kuyumculuk ve Takı Tasarımı",
+    "count": 6,
+    "courses": [
+      {
+        "name": "Kuyumculuk Teknikleri",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Kuyumculuk ve Takı Tasarımı 1. Sınıf"
+      },
+      {
+        "name": "Takı Tasarımı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kuyumculuk ve Takı Tasarımı 1. Sınıf"
+      },
+      {
+        "name": "Değerli Taş İşleme",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Kuyumculuk ve Takı Tasarımı 2. Sınıf"
+      },
+      {
+        "name": "Kuyumculuk Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Kuyumculuk ve Takı Tasarımı 2. Sınıf"
+      },
+      {
+        "name": "Takı Tasarım Teknikleri",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Kuyumculuk ve Takı Tasarımı 1. Sınıf"
+      },
+      {
+        "name": "Kuyumculuk Malzeme Bilgisi",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Kuyumculuk ve Takı Tasarımı 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Makine ve Metal Teknolojileri",
+    "count": 9,
+    "courses": [
+      {
+        "name": "Makine Elemanları",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Makine ve Metal Teknolojileri 1. Sınıf"
+      },
+      {
+        "name": "Malzeme Bilgisi",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Makine ve Metal Teknolojileri 1. Sınıf"
+      },
+      {
+        "name": "Teknik Resim",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Makine ve Metal Teknolojileri 1. Sınıf"
+      },
+      {
+        "name": "Makine Tasarımı",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Makine ve Metal Teknolojileri 2. Sınıf"
+      },
+      {
+        "name": "Üretim Teknolojileri",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Makine ve Metal Teknolojileri 2. Sınıf"
+      },
+      {
+        "name": "Makine Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Makine ve Metal Teknolojileri 2. Sınıf"
+      },
+      {
+        "name": "Makine Elemanları",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Makine ve Metal Teknolojileri 1. Sınıf"
+      },
+      {
+        "name": "Malzeme Bilgisi",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Makine ve Metal Teknolojileri 1. Sınıf"
+      },
+      {
+        "name": "Teknik Resim",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Makine ve Metal Teknolojileri 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Mekatronik",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Mekatronik Sistemler",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Mekatronik 1. Sınıf"
+      },
+      {
+        "name": "Hidrolik ve Pnömatik",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Mekatronik 1. Sınıf"
+      },
+      {
+        "name": "Mekatronik Tasarım",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Mekatronik 2. Sınıf"
+      },
+      {
+        "name": "Mekatronik Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Mekatronik 2. Sınıf"
+      },
+      {
+        "name": "Robotik Sistemler",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Mekatronik 2. Sınıf"
+      },
+      {
+        "name": "Mekatronik Sistemler",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Mekatronik 1. Sınıf"
+      },
+      {
+        "name": "Hidrolik ve Pnömatik",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Mekatronik 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Mimari Dekoratif Sanatlar",
+    "count": 6,
+    "courses": [
+      {
+        "name": "Mimari Dekoratif Sanatlar",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Mimari Dekoratif Sanatlar 1. Sınıf"
+      },
+      {
+        "name": "Seramik Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Mimari Dekoratif Sanatlar 1. Sınıf"
+      },
+      {
+        "name": "Vitray Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Mimari Dekoratif Sanatlar 2. Sınıf"
+      },
+      {
+        "name": "Mimari Dekoratif Sanatlar Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Mimari Dekoratif Sanatlar 2. Sınıf"
+      },
+      {
+        "name": "Seramik Desen Tasarımı",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Mimari Dekoratif Sanatlar 1. Sınıf"
+      },
+      {
+        "name": "Mimari Tarih",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Mimari Dekoratif Sanatlar 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Motor Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Şanzıman ve Aktarma Organları",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Fren Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Motorlu Araçlar Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Ulaştırma Teknolojisi",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Motor Teknolojisi",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Şanzıman ve Aktarma Organları",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Otomotiv Teknolojisi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Otomotiv Teknolojisi",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Otomotiv Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Otomotiv Elektrik Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Otomotiv Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Otomotiv Elektronik Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Otomotiv Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Otomotiv Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Otomotiv Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Otomotiv Güvenlik Sistemleri",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Otomotiv Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Otomotiv Teknolojisi",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Otomotiv Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Otomotiv Elektrik Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Otomotiv Teknolojisi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Radyo ve Televizyon Teknolojisi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Radyo ve TV Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Radyo ve Televizyon Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Ses ve Görüntü Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Radyo ve Televizyon Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Yayın Teknolojileri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Radyo ve Televizyon Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Radyo ve TV Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Radyo ve Televizyon Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Dijital Yayıncılık",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Radyo ve Televizyon Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Radyo ve TV Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Radyo ve Televizyon Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Ses ve Görüntü Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Radyo ve Televizyon Teknolojisi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Tekstil ve Halı Makineleri",
+    "count": 6,
+    "courses": [
+      {
+        "name": "Tekstil Makineleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil ve Halı Makineleri 1. Sınıf"
+      },
+      {
+        "name": "Halı Dokuma Makineleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil ve Halı Makineleri 1. Sınıf"
+      },
+      {
+        "name": "Tekstil Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil ve Halı Makineleri 2. Sınıf"
+      },
+      {
+        "name": "Tekstil Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Tekstil ve Halı Makineleri 2. Sınıf"
+      },
+      {
+        "name": "Tekstil Makineleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil ve Halı Makineleri 1. Sınıf"
+      },
+      {
+        "name": "Halı Dokuma Makineleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil ve Halı Makineleri 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+    "count": 6,
+    "courses": [
+      {
+        "name": "Tekstil Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf"
+      },
+      {
+        "name": "Giyim Üretim Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf"
+      },
+      {
+        "name": "Ayakkabı Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf"
+      },
+      {
+        "name": "Deri Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf"
+      },
+      {
+        "name": "Tekstil Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf"
+      },
+      {
+        "name": "Tekstil Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "Un ve Unlu Mamüller Teknolojisi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "Un Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Un ve Unlu Mamüller Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Ekmekçilik Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Un ve Unlu Mamüller Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Pastacılık Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Un ve Unlu Mamüller Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Unlu Mamüller Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "Un ve Unlu Mamüller Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Kalite Kontrol",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "Un ve Unlu Mamüller Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Un Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Un ve Unlu Mamüller Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Ekmekçilik Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "Un ve Unlu Mamüller Teknolojisi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "İklimlendirme ve Soğutma Teknolojisi",
+    "count": 7,
+    "courses": [
+      {
+        "name": "İklimlendirme Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "İklimlendirme ve Soğutma Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Soğutma Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "İklimlendirme ve Soğutma Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Isıtma Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "İklimlendirme ve Soğutma Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "İklimlendirme Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "İklimlendirme ve Soğutma Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "Enerji Verimliliği",
+        "hours": 2,
+        "type": "zorunlu",
+        "target_class": "İklimlendirme ve Soğutma Teknolojisi 2. Sınıf"
+      },
+      {
+        "name": "İklimlendirme Sistemleri",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "İklimlendirme ve Soğutma Teknolojisi 1. Sınıf"
+      },
+      {
+        "name": "Soğutma Teknolojisi",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "İklimlendirme ve Soğutma Teknolojisi 1. Sınıf"
+      }
+    ]
+  },
+  {
+    "department": "İmalat Yürütme Sistemi Operatörlüğü",
+    "count": 6,
+    "courses": [
+      {
+        "name": "İmalat Yürütme Sistemleri",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "İmalat Yürütme Sistemi Operatörlüğü 1. Sınıf"
+      },
+      {
+        "name": "Üretim Planlama",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "İmalat Yürütme Sistemi Operatörlüğü 1. Sınıf"
+      },
+      {
+        "name": "Kalite Kontrol",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "İmalat Yürütme Sistemi Operatörlüğü 2. Sınıf"
+      },
+      {
+        "name": "İmalat Atölye",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "İmalat Yürütme Sistemi Operatörlüğü 2. Sınıf"
+      },
+      {
+        "name": "İmalat Yürütme Sistemleri",
+        "hours": 4,
+        "type": "zorunlu",
+        "target_class": "İmalat Yürütme Sistemi Operatörlüğü 1. Sınıf"
+      },
+      {
+        "name": "Üretim Planlama",
+        "hours": 3,
+        "type": "zorunlu",
+        "target_class": "İmalat Yürütme Sistemi Operatörlüğü 1. Sınıf"
+      }
+    ]
+  }
+]

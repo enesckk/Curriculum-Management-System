@@ -1,0 +1,3505 @@
+{
+  "staff": [
+    {
+      "name": "Prof. Dr. Ahmet Yılmaz",
+      "title": "Prof. Dr.",
+      "department": "El Sanatları"
+    },
+    {
+      "name": "Doç. Dr. Fatma Demir",
+      "title": "Doç. Dr.",
+      "department": "Makine ve Metal Teknolojileri"
+    },
+    {
+      "name": "Dr. Öğr. Üyesi Mehmet Kaya",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Gıda İşleme"
+    },
+    {
+      "name": "Öğr. Gör. Ayşe Özkan",
+      "title": "Öğr. Gör.",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri"
+    },
+    {
+      "name": "Arş. Gör. Mustafa Çelik",
+      "title": "Arş. Gör.",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi"
+    },
+    {
+      "name": "Prof. Dr. Zeynep Arslan",
+      "title": "Prof. Dr.",
+      "department": "Elektronik ve Otomasyon"
+    },
+    {
+      "name": "Doç. Dr. Ali Yıldız",
+      "title": "Doç. Dr.",
+      "department": "Elektrik ve Enerji"
+    },
+    {
+      "name": "Dr. Öğr. Üyesi Seda Korkmaz",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi"
+    },
+    {
+      "name": "Öğr. Gör. Emre Şahin",
+      "title": "Öğr. Gör.",
+      "department": "Halıcılık ve Kilimcilik"
+    },
+    {
+      "name": "Arş. Gör. Elif Yılmaz",
+      "title": "Arş. Gör.",
+      "department": "Mimari Dekoratif Sanatlar"
+    },
+    {
+      "name": "Prof. Dr. Hasan Demir",
+      "title": "Prof. Dr.",
+      "department": "Kuyumculuk ve Takı Tasarımı"
+    },
+    {
+      "name": "Doç. Dr. Merve Özkan",
+      "title": "Doç. Dr.",
+      "department": "El Sanatları"
+    },
+    {
+      "name": "Dr. Öğr. Üyesi Can Yıldırım",
+      "title": "Dr. Öğr. Üyesi",
+      "department": "Makine ve Metal Teknolojileri"
+    },
+    {
+      "name": "Öğr. Gör. Derya Kaya",
+      "title": "Öğr. Gör.",
+      "department": "Gıda İşleme"
+    },
+    {
+      "name": "Arş. Gör. Burak Şahin",
+      "title": "Arş. Gör.",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri"
+    }
+  ],
+  "departments": [
+    {
+      "id": "el_sanatlari",
+      "name": "El Sanatları",
+      "classes": [
+        "1. Sınıf",
+        "2. Sınıf"
+      ],
+      "sub_departments": [
+        {
+          "id": "halicilik_kilimcilik",
+          "name": "Halıcılık ve Kilimcilik",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "mimari_dekoratif",
+          "name": "Mimari Dekoratif Sanatlar",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "kuyumculuk_taki",
+          "name": "Kuyumculuk ve Takı Tasarımı",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "makine_metal",
+      "name": "Makine ve Metal Teknolojileri",
+      "classes": [
+        "1. Sınıf",
+        "2. Sınıf"
+      ],
+      "sub_departments": [
+        {
+          "id": "tekstil_halı_makineleri",
+          "name": "Tekstil ve Halı Makineleri",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "makine",
+          "name": "Makine",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "imalat_yonetim",
+          "name": "İmalat Yürütme Sistemi Operatörlüğü",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gida_isleme",
+      "name": "Gıda İşleme Bölümü",
+      "classes": [
+        "1. Sınıf",
+        "2. Sınıf"
+      ],
+      "sub_departments": [
+        {
+          "id": "gida_kalite_kontrol",
+          "name": "Gıda Kalite Kontrolü ve Analizi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "gida_teknolojisi",
+          "name": "Gıda Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tekstil_giyim",
+      "name": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "classes": [
+        "1. Sınıf",
+        "2. Sınıf"
+      ],
+      "sub_departments": [
+        {
+          "id": "tekstil_teknolojisi",
+          "name": "Tekstil Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "giyim_uretim_teknolojisi",
+          "name": "Giyim Üretim Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "ayakkabı_ve_saraciye",
+          "name": "Ayakkabı ve Saraciye Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kimya_kimyasal",
+      "name": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "classes": [
+        "1. Sınıf",
+        "2. Sınıf"
+      ],
+      "sub_departments": [
+        {
+          "id": "kimya_teknolojisi",
+          "name": "Kimya Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "boya_teknolojisi",
+          "name": "Boya Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elektronik_otomasyon",
+      "name": "Elektronik ve Otomasyon",
+      "classes": [
+        "1. Sınıf",
+        "2. Sınıf"
+      ],
+      "sub_departments": [
+        {
+          "id": "elektronik_teknolojisi",
+          "name": "Elektronik Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "endustriyel_elektronik",
+          "name": "Endüstriyel Elektronik",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elektrik_enerji",
+      "name": "Elektrik ve Enerji",
+      "classes": [
+        "1. Sınıf",
+        "2. Sınıf"
+      ],
+      "sub_departments": [
+        {
+          "id": "elektrik_teknolojisi",
+          "name": "Elektrik Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "elektrik_enerji_sistemleri",
+          "name": "Elektrik Enerji Sistemleri",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motorlu_araclar",
+      "name": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "classes": [
+        "1. Sınıf",
+        "2. Sınıf"
+      ],
+      "sub_departments": [
+        {
+          "id": "otomotiv_teknolojisi",
+          "name": "Otomotiv Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        },
+        {
+          "id": "motorlu_araclar_teknolojisi",
+          "name": "Motorlu Araçlar Teknolojisi",
+          "classes": [
+            "1. Sınıf",
+            "2. Sınıf"
+          ]
+        }
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "course_id": "NTMYO_001",
+      "name": "Temel Matematik",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_002",
+      "name": "Temel Fizik",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_003",
+      "name": "Temel Kimya",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_004",
+      "name": "Bilgisayar Kullanımı",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_005",
+      "name": "Türk Dili I",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_006",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi I",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_007",
+      "name": "Yabancı Dil I",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_008",
+      "name": "Meslek Etiği",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_009",
+      "name": "İş Sağlığı ve Güvenliği",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_010",
+      "name": "Kalite Güvence ve Standartları",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_011",
+      "name": "Araştırma Yöntem ve Teknikleri",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_012",
+      "name": "Girişimcilik",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_013",
+      "name": "İletişim",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_014",
+      "name": "Türk Dili II",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_015",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi II",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_016",
+      "name": "Yabancı Dil II",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_017",
+      "name": "El Sanatları Tarihi",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_018",
+      "name": "El Sanatları Tasarımı",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_019",
+      "name": "Geleneksel El Sanatları",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_020",
+      "name": "Modern El Sanatları",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_021",
+      "name": "El Sanatları Uygulamaları",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_022",
+      "name": "El Sanatları Projesi",
+      "department": "El Sanatları",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "El Sanatları 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_023",
+      "name": "Halıcılık ve Kilimcilik Temel Bilgileri",
+      "department": "Halıcılık ve Kilimcilik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Halıcılık ve Kilimcilik 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_024",
+      "name": "Halıcılık ve Kilimcilik Teknolojisi",
+      "department": "Halıcılık ve Kilimcilik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Halıcılık ve Kilimcilik 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_025",
+      "name": "Halıcılık ve Kilimcilik Uygulamaları",
+      "department": "Halıcılık ve Kilimcilik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Halıcılık ve Kilimcilik 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_026",
+      "name": "Halıcılık ve Kilimcilik Tasarımı",
+      "department": "Halıcılık ve Kilimcilik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Halıcılık ve Kilimcilik 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_027",
+      "name": "Halıcılık ve Kilimcilik Analizleri",
+      "department": "Halıcılık ve Kilimcilik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Halıcılık ve Kilimcilik 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_028",
+      "name": "Halıcılık ve Kilimcilik Projesi",
+      "department": "Halıcılık ve Kilimcilik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Halıcılık ve Kilimcilik 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_029",
+      "name": "Mimari Dekoratif Sanatlar Temel Bilgileri",
+      "department": "Mimari Dekoratif Sanatlar",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Mimari Dekoratif Sanatlar 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_030",
+      "name": "Mimari Dekoratif Sanatlar Teknolojisi",
+      "department": "Mimari Dekoratif Sanatlar",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Mimari Dekoratif Sanatlar 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_031",
+      "name": "Mimari Dekoratif Sanatlar Uygulamaları",
+      "department": "Mimari Dekoratif Sanatlar",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Mimari Dekoratif Sanatlar 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_032",
+      "name": "Mimari Dekoratif Sanatlar Tasarımı",
+      "department": "Mimari Dekoratif Sanatlar",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Mimari Dekoratif Sanatlar 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_033",
+      "name": "Mimari Dekoratif Sanatlar Analizleri",
+      "department": "Mimari Dekoratif Sanatlar",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Mimari Dekoratif Sanatlar 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_034",
+      "name": "Mimari Dekoratif Sanatlar Projesi",
+      "department": "Mimari Dekoratif Sanatlar",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Mimari Dekoratif Sanatlar 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_035",
+      "name": "Kuyumculuk ve Takı Tasarımı Temel Bilgileri",
+      "department": "Kuyumculuk ve Takı Tasarımı",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kuyumculuk ve Takı Tasarımı 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_036",
+      "name": "Kuyumculuk ve Takı Tasarımı Teknolojisi",
+      "department": "Kuyumculuk ve Takı Tasarımı",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kuyumculuk ve Takı Tasarımı 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_037",
+      "name": "Kuyumculuk ve Takı Tasarımı Uygulamaları",
+      "department": "Kuyumculuk ve Takı Tasarımı",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kuyumculuk ve Takı Tasarımı 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_038",
+      "name": "Kuyumculuk ve Takı Tasarımı Tasarımı",
+      "department": "Kuyumculuk ve Takı Tasarımı",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kuyumculuk ve Takı Tasarımı 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_039",
+      "name": "Kuyumculuk ve Takı Tasarımı Analizleri",
+      "department": "Kuyumculuk ve Takı Tasarımı",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kuyumculuk ve Takı Tasarımı 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_040",
+      "name": "Kuyumculuk ve Takı Tasarımı Projesi",
+      "department": "Kuyumculuk ve Takı Tasarımı",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kuyumculuk ve Takı Tasarımı 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_041",
+      "name": "Temel Matematik",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_042",
+      "name": "Temel Fizik",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_043",
+      "name": "Temel Kimya",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_044",
+      "name": "Bilgisayar Kullanımı",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_045",
+      "name": "Türk Dili I",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_046",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi I",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_047",
+      "name": "Yabancı Dil I",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_048",
+      "name": "Meslek Etiği",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_049",
+      "name": "İş Sağlığı ve Güvenliği",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_050",
+      "name": "Kalite Güvence ve Standartları",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_051",
+      "name": "Araştırma Yöntem ve Teknikleri",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_052",
+      "name": "Girişimcilik",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_053",
+      "name": "İletişim",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_054",
+      "name": "Türk Dili II",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_055",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi II",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_056",
+      "name": "Yabancı Dil II",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_057",
+      "name": "Teknik Resim",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_058",
+      "name": "Malzeme Bilgisi",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_059",
+      "name": "Makine Elemanları",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_060",
+      "name": "Makine Tasarımı",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_061",
+      "name": "Üretim Teknolojileri",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_062",
+      "name": "Makine Projesi",
+      "department": "Makine ve Metal Teknolojileri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine ve Metal Teknolojileri 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_063",
+      "name": "Tekstil ve Halı Makineleri Temel Bilgileri",
+      "department": "Tekstil ve Halı Makineleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil ve Halı Makineleri 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_064",
+      "name": "Tekstil ve Halı Makineleri Teknolojisi",
+      "department": "Tekstil ve Halı Makineleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil ve Halı Makineleri 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_065",
+      "name": "Tekstil ve Halı Makineleri Uygulamaları",
+      "department": "Tekstil ve Halı Makineleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil ve Halı Makineleri 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_066",
+      "name": "Tekstil ve Halı Makineleri Tasarımı",
+      "department": "Tekstil ve Halı Makineleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil ve Halı Makineleri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_067",
+      "name": "Tekstil ve Halı Makineleri Analizleri",
+      "department": "Tekstil ve Halı Makineleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil ve Halı Makineleri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_068",
+      "name": "Tekstil ve Halı Makineleri Projesi",
+      "department": "Tekstil ve Halı Makineleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil ve Halı Makineleri 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_069",
+      "name": "Makine Temel Bilgileri",
+      "department": "Makine",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Makine 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_070",
+      "name": "Makine Teknolojisi",
+      "department": "Makine",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_071",
+      "name": "Makine Uygulamaları",
+      "department": "Makine",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_072",
+      "name": "Makine Tasarımı",
+      "department": "Makine",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_073",
+      "name": "Makine Analizleri",
+      "department": "Makine",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_074",
+      "name": "Makine Projesi",
+      "department": "Makine",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Makine 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_075",
+      "name": "İmalat Yürütme Sistemi Operatörlüğü Temel Bilgileri",
+      "department": "İmalat Yürütme Sistemi Operatörlüğü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "İmalat Yürütme Sistemi Operatörlüğü 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_076",
+      "name": "İmalat Yürütme Sistemi Operatörlüğü Teknolojisi",
+      "department": "İmalat Yürütme Sistemi Operatörlüğü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "İmalat Yürütme Sistemi Operatörlüğü 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_077",
+      "name": "İmalat Yürütme Sistemi Operatörlüğü Uygulamaları",
+      "department": "İmalat Yürütme Sistemi Operatörlüğü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "İmalat Yürütme Sistemi Operatörlüğü 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_078",
+      "name": "İmalat Yürütme Sistemi Operatörlüğü Tasarımı",
+      "department": "İmalat Yürütme Sistemi Operatörlüğü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "İmalat Yürütme Sistemi Operatörlüğü 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_079",
+      "name": "İmalat Yürütme Sistemi Operatörlüğü Analizleri",
+      "department": "İmalat Yürütme Sistemi Operatörlüğü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "İmalat Yürütme Sistemi Operatörlüğü 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_080",
+      "name": "İmalat Yürütme Sistemi Operatörlüğü Projesi",
+      "department": "İmalat Yürütme Sistemi Operatörlüğü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "İmalat Yürütme Sistemi Operatörlüğü 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_081",
+      "name": "Temel Matematik",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_082",
+      "name": "Temel Fizik",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_083",
+      "name": "Temel Kimya",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_084",
+      "name": "Bilgisayar Kullanımı",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_085",
+      "name": "Türk Dili I",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_086",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi I",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_087",
+      "name": "Yabancı Dil I",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_088",
+      "name": "Meslek Etiği",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_089",
+      "name": "İş Sağlığı ve Güvenliği",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_090",
+      "name": "Kalite Güvence ve Standartları",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_091",
+      "name": "Araştırma Yöntem ve Teknikleri",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_092",
+      "name": "Girişimcilik",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_093",
+      "name": "İletişim",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_094",
+      "name": "Türk Dili II",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_095",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi II",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_096",
+      "name": "Yabancı Dil II",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_097",
+      "name": "Gıda Kimyası",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_098",
+      "name": "Gıda Mikrobiyolojisi",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_099",
+      "name": "Gıda Teknolojisi",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_100",
+      "name": "Gıda Güvenliği",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_101",
+      "name": "Gıda Analizleri",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_102",
+      "name": "Gıda Projesi",
+      "department": "Gıda İşleme Bölümü",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda İşleme Bölümü 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_103",
+      "name": "Gıda Kalite Kontrolü ve Analizi Temel Bilgileri",
+      "department": "Gıda Kalite Kontrolü ve Analizi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda Kalite Kontrolü ve Analizi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_104",
+      "name": "Gıda Kalite Kontrolü ve Analizi Teknolojisi",
+      "department": "Gıda Kalite Kontrolü ve Analizi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Kalite Kontrolü ve Analizi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_105",
+      "name": "Gıda Kalite Kontrolü ve Analizi Uygulamaları",
+      "department": "Gıda Kalite Kontrolü ve Analizi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Kalite Kontrolü ve Analizi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_106",
+      "name": "Gıda Kalite Kontrolü ve Analizi Tasarımı",
+      "department": "Gıda Kalite Kontrolü ve Analizi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Kalite Kontrolü ve Analizi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_107",
+      "name": "Gıda Kalite Kontrolü ve Analizi Analizleri",
+      "department": "Gıda Kalite Kontrolü ve Analizi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Kalite Kontrolü ve Analizi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_108",
+      "name": "Gıda Kalite Kontrolü ve Analizi Projesi",
+      "department": "Gıda Kalite Kontrolü ve Analizi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Kalite Kontrolü ve Analizi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_109",
+      "name": "Gıda Teknolojisi Temel Bilgileri",
+      "department": "Gıda Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Gıda Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_110",
+      "name": "Gıda Teknolojisi Teknolojisi",
+      "department": "Gıda Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_111",
+      "name": "Gıda Teknolojisi Uygulamaları",
+      "department": "Gıda Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_112",
+      "name": "Gıda Teknolojisi Tasarımı",
+      "department": "Gıda Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_113",
+      "name": "Gıda Teknolojisi Analizleri",
+      "department": "Gıda Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_114",
+      "name": "Gıda Teknolojisi Projesi",
+      "department": "Gıda Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Gıda Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_115",
+      "name": "Temel Matematik",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_116",
+      "name": "Temel Fizik",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_117",
+      "name": "Temel Kimya",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_118",
+      "name": "Bilgisayar Kullanımı",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_119",
+      "name": "Türk Dili I",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_120",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi I",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_121",
+      "name": "Yabancı Dil I",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_122",
+      "name": "Meslek Etiği",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_123",
+      "name": "İş Sağlığı ve Güvenliği",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_124",
+      "name": "Kalite Güvence ve Standartları",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_125",
+      "name": "Araştırma Yöntem ve Teknikleri",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_126",
+      "name": "Girişimcilik",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_127",
+      "name": "İletişim",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_128",
+      "name": "Türk Dili II",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_129",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi II",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_130",
+      "name": "Yabancı Dil II",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_131",
+      "name": "Tekstil Kimyası",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_132",
+      "name": "Tekstil Teknolojisi",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_133",
+      "name": "Tekstil Tasarımı",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_134",
+      "name": "Tekstil Analizleri",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_135",
+      "name": "Tekstil Uygulamaları",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_136",
+      "name": "Tekstil Projesi",
+      "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil, Giyim, Ayakkabı ve Deri 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_137",
+      "name": "Tekstil Teknolojisi Temel Bilgileri",
+      "department": "Tekstil Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Tekstil Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_138",
+      "name": "Tekstil Teknolojisi Teknolojisi",
+      "department": "Tekstil Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_139",
+      "name": "Tekstil Teknolojisi Uygulamaları",
+      "department": "Tekstil Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_140",
+      "name": "Tekstil Teknolojisi Tasarımı",
+      "department": "Tekstil Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_141",
+      "name": "Tekstil Teknolojisi Analizleri",
+      "department": "Tekstil Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_142",
+      "name": "Tekstil Teknolojisi Projesi",
+      "department": "Tekstil Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Tekstil Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_143",
+      "name": "Giyim Üretim Teknolojisi Temel Bilgileri",
+      "department": "Giyim Üretim Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Giyim Üretim Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_144",
+      "name": "Giyim Üretim Teknolojisi Teknolojisi",
+      "department": "Giyim Üretim Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Giyim Üretim Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_145",
+      "name": "Giyim Üretim Teknolojisi Uygulamaları",
+      "department": "Giyim Üretim Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Giyim Üretim Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_146",
+      "name": "Giyim Üretim Teknolojisi Tasarımı",
+      "department": "Giyim Üretim Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Giyim Üretim Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_147",
+      "name": "Giyim Üretim Teknolojisi Analizleri",
+      "department": "Giyim Üretim Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Giyim Üretim Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_148",
+      "name": "Giyim Üretim Teknolojisi Projesi",
+      "department": "Giyim Üretim Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Giyim Üretim Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_149",
+      "name": "Ayakkabı ve Saraciye Teknolojisi Temel Bilgileri",
+      "department": "Ayakkabı ve Saraciye Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Ayakkabı ve Saraciye Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_150",
+      "name": "Ayakkabı ve Saraciye Teknolojisi Teknolojisi",
+      "department": "Ayakkabı ve Saraciye Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Ayakkabı ve Saraciye Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_151",
+      "name": "Ayakkabı ve Saraciye Teknolojisi Uygulamaları",
+      "department": "Ayakkabı ve Saraciye Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Ayakkabı ve Saraciye Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_152",
+      "name": "Ayakkabı ve Saraciye Teknolojisi Tasarımı",
+      "department": "Ayakkabı ve Saraciye Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Ayakkabı ve Saraciye Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_153",
+      "name": "Ayakkabı ve Saraciye Teknolojisi Analizleri",
+      "department": "Ayakkabı ve Saraciye Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Ayakkabı ve Saraciye Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_154",
+      "name": "Ayakkabı ve Saraciye Teknolojisi Projesi",
+      "department": "Ayakkabı ve Saraciye Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Ayakkabı ve Saraciye Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_155",
+      "name": "Temel Matematik",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_156",
+      "name": "Temel Fizik",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_157",
+      "name": "Temel Kimya",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_158",
+      "name": "Bilgisayar Kullanımı",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_159",
+      "name": "Türk Dili I",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_160",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi I",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_161",
+      "name": "Yabancı Dil I",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_162",
+      "name": "Meslek Etiği",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_163",
+      "name": "İş Sağlığı ve Güvenliği",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_164",
+      "name": "Kalite Güvence ve Standartları",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_165",
+      "name": "Araştırma Yöntem ve Teknikleri",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_166",
+      "name": "Girişimcilik",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_167",
+      "name": "İletişim",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_168",
+      "name": "Türk Dili II",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_169",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi II",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_170",
+      "name": "Yabancı Dil II",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_171",
+      "name": "Analitik Kimya",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_172",
+      "name": "Organik Kimya",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_173",
+      "name": "Fizikokimya",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_174",
+      "name": "Kimya Teknolojisi",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_175",
+      "name": "Kimya Uygulamaları",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_176",
+      "name": "Kimya Projesi",
+      "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya ve Kimyasal İşleme Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_177",
+      "name": "Kimya Teknolojisi Temel Bilgileri",
+      "department": "Kimya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Kimya Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_178",
+      "name": "Kimya Teknolojisi Teknolojisi",
+      "department": "Kimya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_179",
+      "name": "Kimya Teknolojisi Uygulamaları",
+      "department": "Kimya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_180",
+      "name": "Kimya Teknolojisi Tasarımı",
+      "department": "Kimya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_181",
+      "name": "Kimya Teknolojisi Analizleri",
+      "department": "Kimya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_182",
+      "name": "Kimya Teknolojisi Projesi",
+      "department": "Kimya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Kimya Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_183",
+      "name": "Boya Teknolojisi Temel Bilgileri",
+      "department": "Boya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Boya Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_184",
+      "name": "Boya Teknolojisi Teknolojisi",
+      "department": "Boya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Boya Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_185",
+      "name": "Boya Teknolojisi Uygulamaları",
+      "department": "Boya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Boya Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_186",
+      "name": "Boya Teknolojisi Tasarımı",
+      "department": "Boya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Boya Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_187",
+      "name": "Boya Teknolojisi Analizleri",
+      "department": "Boya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Boya Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_188",
+      "name": "Boya Teknolojisi Projesi",
+      "department": "Boya Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Boya Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_189",
+      "name": "Temel Matematik",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_190",
+      "name": "Temel Fizik",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_191",
+      "name": "Temel Kimya",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_192",
+      "name": "Bilgisayar Kullanımı",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_193",
+      "name": "Türk Dili I",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_194",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi I",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_195",
+      "name": "Yabancı Dil I",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_196",
+      "name": "Meslek Etiği",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_197",
+      "name": "İş Sağlığı ve Güvenliği",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_198",
+      "name": "Kalite Güvence ve Standartları",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_199",
+      "name": "Araştırma Yöntem ve Teknikleri",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_200",
+      "name": "Girişimcilik",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_201",
+      "name": "İletişim",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_202",
+      "name": "Türk Dili II",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_203",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi II",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_204",
+      "name": "Yabancı Dil II",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_205",
+      "name": "Elektronik Devreler",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_206",
+      "name": "Sayısal Elektronik",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_207",
+      "name": "Mikroişlemciler",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_208",
+      "name": "Otomasyon Sistemleri",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_209",
+      "name": "Elektronik Uygulamaları",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_210",
+      "name": "Elektronik Projesi",
+      "department": "Elektronik ve Otomasyon",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik ve Otomasyon 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_211",
+      "name": "Elektronik Teknolojisi Temel Bilgileri",
+      "department": "Elektronik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektronik Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_212",
+      "name": "Elektronik Teknolojisi Teknolojisi",
+      "department": "Elektronik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_213",
+      "name": "Elektronik Teknolojisi Uygulamaları",
+      "department": "Elektronik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_214",
+      "name": "Elektronik Teknolojisi Tasarımı",
+      "department": "Elektronik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_215",
+      "name": "Elektronik Teknolojisi Analizleri",
+      "department": "Elektronik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_216",
+      "name": "Elektronik Teknolojisi Projesi",
+      "department": "Elektronik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektronik Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_217",
+      "name": "Endüstriyel Elektronik Temel Bilgileri",
+      "department": "Endüstriyel Elektronik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Endüstriyel Elektronik 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_218",
+      "name": "Endüstriyel Elektronik Teknolojisi",
+      "department": "Endüstriyel Elektronik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Endüstriyel Elektronik 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_219",
+      "name": "Endüstriyel Elektronik Uygulamaları",
+      "department": "Endüstriyel Elektronik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Endüstriyel Elektronik 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_220",
+      "name": "Endüstriyel Elektronik Tasarımı",
+      "department": "Endüstriyel Elektronik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Endüstriyel Elektronik 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_221",
+      "name": "Endüstriyel Elektronik Analizleri",
+      "department": "Endüstriyel Elektronik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Endüstriyel Elektronik 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_222",
+      "name": "Endüstriyel Elektronik Projesi",
+      "department": "Endüstriyel Elektronik",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Endüstriyel Elektronik 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_223",
+      "name": "Temel Matematik",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_224",
+      "name": "Temel Fizik",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_225",
+      "name": "Temel Kimya",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_226",
+      "name": "Bilgisayar Kullanımı",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_227",
+      "name": "Türk Dili I",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_228",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi I",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_229",
+      "name": "Yabancı Dil I",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_230",
+      "name": "Meslek Etiği",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_231",
+      "name": "İş Sağlığı ve Güvenliği",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_232",
+      "name": "Kalite Güvence ve Standartları",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_233",
+      "name": "Araştırma Yöntem ve Teknikleri",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_234",
+      "name": "Girişimcilik",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_235",
+      "name": "İletişim",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_236",
+      "name": "Türk Dili II",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_237",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi II",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_238",
+      "name": "Yabancı Dil II",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_239",
+      "name": "Elektrik Devreleri",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_240",
+      "name": "Elektrik Makineleri",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_241",
+      "name": "Güç Sistemleri",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_242",
+      "name": "Enerji Sistemleri",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_243",
+      "name": "Elektrik Uygulamaları",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_244",
+      "name": "Elektrik Projesi",
+      "department": "Elektrik ve Enerji",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik ve Enerji 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_245",
+      "name": "Elektrik Teknolojisi Temel Bilgileri",
+      "department": "Elektrik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_246",
+      "name": "Elektrik Teknolojisi Teknolojisi",
+      "department": "Elektrik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_247",
+      "name": "Elektrik Teknolojisi Uygulamaları",
+      "department": "Elektrik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_248",
+      "name": "Elektrik Teknolojisi Tasarımı",
+      "department": "Elektrik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_249",
+      "name": "Elektrik Teknolojisi Analizleri",
+      "department": "Elektrik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_250",
+      "name": "Elektrik Teknolojisi Projesi",
+      "department": "Elektrik Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_251",
+      "name": "Elektrik Enerji Sistemleri Temel Bilgileri",
+      "department": "Elektrik Enerji Sistemleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Elektrik Enerji Sistemleri 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_252",
+      "name": "Elektrik Enerji Sistemleri Teknolojisi",
+      "department": "Elektrik Enerji Sistemleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Enerji Sistemleri 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_253",
+      "name": "Elektrik Enerji Sistemleri Uygulamaları",
+      "department": "Elektrik Enerji Sistemleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Enerji Sistemleri 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_254",
+      "name": "Elektrik Enerji Sistemleri Tasarımı",
+      "department": "Elektrik Enerji Sistemleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Enerji Sistemleri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_255",
+      "name": "Elektrik Enerji Sistemleri Analizleri",
+      "department": "Elektrik Enerji Sistemleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Enerji Sistemleri 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_256",
+      "name": "Elektrik Enerji Sistemleri Projesi",
+      "department": "Elektrik Enerji Sistemleri",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Elektrik Enerji Sistemleri 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_257",
+      "name": "Temel Matematik",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_258",
+      "name": "Temel Fizik",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_259",
+      "name": "Temel Kimya",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_260",
+      "name": "Bilgisayar Kullanımı",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_261",
+      "name": "Türk Dili I",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_262",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi I",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_263",
+      "name": "Yabancı Dil I",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_264",
+      "name": "Meslek Etiği",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_265",
+      "name": "İş Sağlığı ve Güvenliği",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_266",
+      "name": "Kalite Güvence ve Standartları",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_267",
+      "name": "Araştırma Yöntem ve Teknikleri",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 1. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_268",
+      "name": "Girişimcilik",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_269",
+      "name": "İletişim",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_270",
+      "name": "Türk Dili II",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_271",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi II",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_272",
+      "name": "Yabancı Dil II",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 2,
+      "hours_per_week": 2
+    },
+    {
+      "course_id": "NTMYO_273",
+      "name": "Motor Teknolojisi",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_274",
+      "name": "Şanzıman Sistemleri",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_275",
+      "name": "Fren Sistemleri",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_276",
+      "name": "Elektrik Sistemleri",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_277",
+      "name": "Motorlu Araçlar Uygulamaları",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_278",
+      "name": "Motorlu Araçlar Projesi",
+      "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar ve Ulaştırma Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_279",
+      "name": "Otomotiv Teknolojisi Temel Bilgileri",
+      "department": "Otomotiv Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Otomotiv Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_280",
+      "name": "Otomotiv Teknolojisi Teknolojisi",
+      "department": "Otomotiv Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Otomotiv Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_281",
+      "name": "Otomotiv Teknolojisi Uygulamaları",
+      "department": "Otomotiv Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Otomotiv Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_282",
+      "name": "Otomotiv Teknolojisi Tasarımı",
+      "department": "Otomotiv Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Otomotiv Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_283",
+      "name": "Otomotiv Teknolojisi Analizleri",
+      "department": "Otomotiv Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Otomotiv Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_284",
+      "name": "Otomotiv Teknolojisi Projesi",
+      "department": "Otomotiv Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Otomotiv Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    },
+    {
+      "course_id": "NTMYO_285",
+      "name": "Motorlu Araçlar Teknolojisi Temel Bilgileri",
+      "department": "Motorlu Araçlar Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": false,
+      "target_class": "Motorlu Araçlar Teknolojisi 1. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_286",
+      "name": "Motorlu Araçlar Teknolojisi Teknolojisi",
+      "department": "Motorlu Araçlar Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_287",
+      "name": "Motorlu Araçlar Teknolojisi Uygulamaları",
+      "department": "Motorlu Araçlar Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar Teknolojisi 1. Sınıf",
+      "ects": 4,
+      "hours_per_week": 4
+    },
+    {
+      "course_id": "NTMYO_288",
+      "name": "Motorlu Araçlar Teknolojisi Tasarımı",
+      "department": "Motorlu Araçlar Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_289",
+      "name": "Motorlu Araçlar Teknolojisi Analizleri",
+      "department": "Motorlu Araçlar Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar Teknolojisi 2. Sınıf",
+      "ects": 3,
+      "hours_per_week": 3
+    },
+    {
+      "course_id": "NTMYO_290",
+      "name": "Motorlu Araçlar Teknolojisi Projesi",
+      "department": "Motorlu Araçlar Teknolojisi",
+      "level": "Önlisans",
+      "course_type": "zorunlu",
+      "is_laboratory": true,
+      "target_class": "Motorlu Araçlar Teknolojisi 2. Sınıf",
+      "ects": 6,
+      "hours_per_week": 6
+    }
+  ]
+}

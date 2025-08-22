@@ -1,0 +1,510 @@
+[
+  {
+    "instructor_id": "NTMYO_001",
+    "name": "Hüseyin BOZKURT",
+    "title": "Prof. Dr.",
+    "department": "El Sanatları",
+    "email": "huseyin.bozkurt@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_002",
+    "name": "Songül KESEN",
+    "title": "Doç. Dr.",
+    "department": "El Sanatları",
+    "email": "songul.kesen@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_003",
+    "name": "Hakan TUTUMLU",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "El Sanatları",
+    "email": "hakan.tutumlu@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_004",
+    "name": "Aykut BİLİCİ",
+    "title": "Öğr. Gör.",
+    "department": "El Sanatları",
+    "email": "aykut.bilici@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_005",
+    "name": "Mehmet Hakan MORCALI",
+    "title": "Prof. Dr.",
+    "department": "El Sanatları",
+    "email": "mehmet.hakan.morcali@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_006",
+    "name": "SİBEL KANMAZALP",
+    "title": "Prof. Dr.",
+    "department": "El Sanatları",
+    "email": "sibel.kanmazalp@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_007",
+    "name": "SİNEM GÜNEŞOĞLU",
+    "title": "Prof. Dr.",
+    "department": "El Sanatları",
+    "email": "sinem.gunesoglu@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_008",
+    "name": "Erkan AĞYÜZ",
+    "title": "Doç. Dr.",
+    "department": "El Sanatları",
+    "email": "erkan.agyuz@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_009",
+    "name": "Yusuf YILMAZ",
+    "title": "Doç. Dr.",
+    "department": "El Sanatları",
+    "email": "yusuf.yilmaz@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_010",
+    "name": "Ahmet Oral SARIOĞLU",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "El Sanatları",
+    "email": "ahmet.oral.sarioglu@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_011",
+    "name": "Cemile Emel YAZ",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "El Sanatları",
+    "email": "cemile.emel.yaz@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_012",
+    "name": "Emre Harun KARAASLAN",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "El Sanatları",
+    "email": "emre.harun.karaaslan@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_013",
+    "name": "Gülbin FİDAN",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "El Sanatları",
+    "email": "gulbin.fidan@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_014",
+    "name": "GÜLTEN ŞEKEROĞLU",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "El Sanatları",
+    "email": "gulten.sekeroglu@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_015",
+    "name": "HİCRAN UZUN KARKA",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "Makine ve Metal Teknolojileri",
+    "email": "hicran.uzun.karka@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_016",
+    "name": "MAHMUT KAPLAN",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "Makine ve Metal Teknolojileri",
+    "email": "mahmut.kaplan@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_017",
+    "name": "Mahmut KILIÇLI",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "Makine ve Metal Teknolojileri",
+    "email": "mahmut.kilicli@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_018",
+    "name": "MEHMET AKİF ÖZÇOBAN",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "Makine ve Metal Teknolojileri",
+    "email": "mehmet.akif.ozcoban@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_019",
+    "name": "Murat GÜLBAY",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "Makine ve Metal Teknolojileri",
+    "email": "murat.gulbay@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_020",
+    "name": "Murtaza YILDIRIM",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "Makine ve Metal Teknolojileri",
+    "email": "murtaza.yildirim@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_021",
+    "name": "Necdet DEMİRHAN",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "Makine ve Metal Teknolojileri",
+    "email": "necdet.demirhan@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_022",
+    "name": "ŞAKİR SELÇUK SEÇİLMİŞ",
+    "title": "Dr. Öğr. Üyesi",
+    "department": "Makine ve Metal Teknolojileri",
+    "email": "sakir.selcuk.secilmis@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_023",
+    "name": "Adem MERT",
+    "title": "Öğr. Gör.",
+    "department": "Gıda İşleme Bölümü",
+    "email": "adem.mert@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_024",
+    "name": "Bahar SÜRMELİHİNDİ",
+    "title": "Öğr. Gör.",
+    "department": "Gıda İşleme Bölümü",
+    "email": "bahar.surmelihindi@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_025",
+    "name": "Ahmet AYCAN",
+    "title": "Öğr. Gör.",
+    "department": "Gıda İşleme Bölümü",
+    "email": "ahmet.aycan@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_026",
+    "name": "Aysun POLAT",
+    "title": "Öğr. Gör.",
+    "department": "Gıda İşleme Bölümü",
+    "email": "aysun.polat@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_027",
+    "name": "Ahmet EREN",
+    "title": "Öğr. Gör.",
+    "department": "Gıda İşleme Bölümü",
+    "email": "ahmet.eren@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_028",
+    "name": "Derya ÖZDEMİR",
+    "title": "Öğr. Gör.",
+    "department": "Gıda Kalite Kontrolü ve Analizi",
+    "email": "derya.ozdemir@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_029",
+    "name": "Bilal KAYA",
+    "title": "Öğr. Gör.",
+    "department": "Gıda Kalite Kontrolü ve Analizi",
+    "email": "bilal.kaya@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_030",
+    "name": "Cuma KARATAŞ",
+    "title": "Öğr. Gör.",
+    "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+    "email": "cuma.karatas@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_031",
+    "name": "Didar ÇELER",
+    "title": "Öğr. Gör.",
+    "department": "Tekstil, Giyim, Ayakkabı ve Deri",
+    "email": "didar.celer@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_032",
+    "name": "DÜRDANE ÖZBAY",
+    "title": "Öğr. Gör.",
+    "department": "Ayakkabı Tasarım ve Üretim",
+    "email": "durdane.ozbay@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_033",
+    "name": "Ercan UYGUN",
+    "title": "Öğr. Gör.",
+    "department": "Ayakkabı Tasarım ve Üretim",
+    "email": "ercan.uygun@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_034",
+    "name": "Eda Elgin KILIÇ",
+    "title": "Öğr. Gör. Dr.",
+    "department": "Giyim Üretim Teknolojisi",
+    "email": "eda.elgin.kilic@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_035",
+    "name": "Eyüp ÇAKI",
+    "title": "Öğr. Gör. Dr.",
+    "department": "Giyim Üretim Teknolojisi",
+    "email": "eyup.caki@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_036",
+    "name": "Fatma Nur YAMAN",
+    "title": "Öğr. Gör.",
+    "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+    "email": "fatma.nur.yaman@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_037",
+    "name": "Halit UFACIK",
+    "title": "Öğr. Gör.",
+    "department": "Kimya ve Kimyasal İşleme Teknolojisi",
+    "email": "halit.ufacik@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_038",
+    "name": "İsmail KARALI",
+    "title": "Öğr. Gör. Dr.",
+    "department": "Elektronik ve Otomasyon",
+    "email": "ismail.karali@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_039",
+    "name": "Hasan ÖZSİNCAN",
+    "title": "Öğr. Gör.",
+    "department": "Elektronik ve Otomasyon",
+    "email": "hasan.ozsincan@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_040",
+    "name": "Musa YILMAZ",
+    "title": "Öğr. Gör. Dr.",
+    "department": "Elektronik ve Otomasyon",
+    "email": "musa.yilmaz@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_041",
+    "name": "Ömer UÇTU",
+    "title": "Öğr. Gör. Dr.",
+    "department": "Kontrol ve Otomasyon",
+    "email": "omer.uctu@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_042",
+    "name": "Özkan BOZOĞLAN",
+    "title": "Öğr. Gör.",
+    "department": "Kontrol ve Otomasyon",
+    "email": "ozkan.bozoglan@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_043",
+    "name": "Özge Düren",
+    "title": "Öğr. Gör.",
+    "department": "Mekatronik",
+    "email": "ozge.duren@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_044",
+    "name": "Öznur ÖZDİNÇ",
+    "title": "Öğr. Gör.",
+    "department": "Mekatronik",
+    "email": "oznur.ozdinc@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_045",
+    "name": "Serkan ÖZKAN",
+    "title": "Öğr. Gör.",
+    "department": "Radyo ve Televizyon Teknolojisi",
+    "email": "serkan.ozkan@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_046",
+    "name": "Süleyman BAYAR",
+    "title": "Öğr. Gör. Dr.",
+    "department": "Radyo ve Televizyon Teknolojisi",
+    "email": "suleyman.bayar@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_047",
+    "name": "Tuğba TÖLEK",
+    "title": "Öğr. Gör.",
+    "department": "Elektronik Haberleşme",
+    "email": "tugba.tolek@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_048",
+    "name": "Tolga BÜYÜKMURAT",
+    "title": "Öğr. Gör.",
+    "department": "Elektronik Haberleşme",
+    "email": "tolga.buyukmurat@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_049",
+    "name": "Büşra ÇELİK",
+    "title": "Öğr. Gör.",
+    "department": "Biyomedikal Cihaz Teknolojisi",
+    "email": "busra.celik@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_050",
+    "name": "DİDEM KERPİÇÇİ",
+    "title": "Öğr. Gör.",
+    "department": "Biyomedikal Cihaz Teknolojisi",
+    "email": "didem.kerpicci@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_051",
+    "name": "DİLAN CANAN ÇELİKEL",
+    "title": "Öğr. Gör. Dr.",
+    "department": "Elektrik ve Enerji",
+    "email": "dilan.canan.celikel@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_052",
+    "name": "ECE KALKANLI TURAN",
+    "title": "Öğr. Gör.",
+    "department": "Elektrik ve Enerji",
+    "email": "ece.kalkanli.turan@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_053",
+    "name": "Emine NABİOĞLU",
+    "title": "Öğr. Gör.",
+    "department": "Elektrik ve Enerji",
+    "email": "emine.nabioglu@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_054",
+    "name": "FATİH TAMER",
+    "title": "Öğr. Gör.",
+    "department": "Doğalgaz ve Tesisat Teknolojisi",
+    "email": "fatih.tamer@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_055",
+    "name": "GÜLDEN ÖZBAY",
+    "title": "Öğr. Gör.",
+    "department": "Doğalgaz ve Tesisat Teknolojisi",
+    "email": "gulden.ozbay@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_056",
+    "name": "GALİP TONUÇ",
+    "title": "Öğr. Gör.",
+    "department": "İklimlendirme ve Soğutma Teknolojisi",
+    "email": "galip.tonuc@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_057",
+    "name": "HÜLYA HENGİRMEN",
+    "title": "Öğr. Gör.",
+    "department": "İklimlendirme ve Soğutma Teknolojisi",
+    "email": "hulya.hengirmen@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_058",
+    "name": "HÜSEYİN MURATOĞLU",
+    "title": "Öğr. Gör.",
+    "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+    "email": "huseyin.muratoglu@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_059",
+    "name": "Mehmet BOSTANCIERİ",
+    "title": "Öğr. Gör.",
+    "department": "Motorlu Araçlar ve Ulaştırma Teknolojisi",
+    "email": "mehmet.bostancieri@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_060",
+    "name": "Mesut ÖZDİNÇ",
+    "title": "Öğr. Gör.",
+    "department": "Otomotiv Teknolojisi",
+    "email": "mesut.ozdinc@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_061",
+    "name": "MUHARREM BALCI",
+    "title": "Öğr. Gör.",
+    "department": "Otomotiv Teknolojisi",
+    "email": "muharrem.balci@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_062",
+    "name": "Mustafa DERE",
+    "title": "Öğr. Gör.",
+    "department": "Otomotiv Teknolojisi",
+    "email": "mustafa.dere@ntmyo.edu.tr"
+  },
+
+  {
+    "instructor_id": "NTMYO_063",
+    "name": "SABİHA BAKAN",
+    "title": "Öğr. Gör.",
+    "department": "Genel",
+    "email": "sabiha.bakan@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_064",
+    "name": "Seda YAPICI SUNAÇ",
+    "title": "Öğr. Gör.",
+    "department": "Genel",
+    "email": "seda.yapici.sunac@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_065",
+    "name": "ŞULE AKŞAMOĞLU",
+    "title": "Öğr. Gör.",
+    "department": "Genel",
+    "email": "sule.aksamoglu@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_066",
+    "name": "ZEYNEP ŞEBNEM YAKAR",
+    "title": "Öğr. Gör.",
+    "department": "Genel",
+    "email": "zeynep.sebnem.yakar@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_067",
+    "name": "Seyfetin BOZBAŞ",
+    "title": "Öğr. Gör.",
+    "department": "Genel",
+    "email": "seyfetin.bozbas@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_068",
+    "name": "Okan ÇELİK",
+    "title": "Öğr. Gör.",
+    "department": "Genel",
+    "email": "okan.celik@ntmyo.edu.tr"
+  },
+  {
+    "instructor_id": "NTMYO_069",
+    "name": "Erdal ÖZTÜRK",
+    "title": "Öğr. Gör.",
+    "department": "Genel",
+    "email": "erdal.ozturk@ntmyo.edu.tr"
+  }
+]
