@@ -1,4 +1,4 @@
-# 📚 Curriculum Management System (Ders Programı Yönetim Sistemi)
+# 📚 Curriculum Management System (Ders Programı Yönetim Sistemi) 
 
 Naci Topçuoğlu Meslek Yüksekokulu için geliştirilmiş modern ve kullanıcı dostu ders programı yönetim sistemi.
 
